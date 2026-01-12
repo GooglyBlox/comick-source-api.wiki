@@ -7,6 +7,9 @@ Sources that will not be supported by this API.
 **RoliaScan** (`roliascan.com`)  
 All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
 
+**RESET SCANS** (`reset-scans.org`)  
+All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
+
 ---
 
 ## Exclusion Criteria
