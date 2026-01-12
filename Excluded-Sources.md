@@ -13,6 +13,9 @@ All pages are Cloudflare-protected. This project does not implement Cloudflare b
 **Genz Toon** (`genzupdates.com`)  
 All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
 
+**Drake Scans** (`drakecomic.org`)  
+All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
+
 ---
 
 ## Exclusion Criteria
