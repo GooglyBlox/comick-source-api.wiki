@@ -16,6 +16,9 @@ All pages are Cloudflare-protected. This project does not implement Cloudflare b
 **Drake Scans** (`drakecomic.org`)  
 All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
 
+**Setsu Scans** (`setsuscans.com`)  
+All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
+
 ---
 
 ## Exclusion Criteria
