@@ -1,0 +1,21 @@
+# Excluded Sources
+
+Sources that will not be supported by this API.
+
+## List
+
+**RoliaScan** (`roliascan.com`)  
+All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
+
+---
+
+## Exclusion Criteria
+
+A source will be excluded if it has:
+- Constant Cloudflare protection
+- Authentication requirements
+- Consistent CAPTCHA challenges
+- Region locks
+- No publicly accessible metadata
+
+To request evaluation of a source, open a GitHub issue with test results demonstrating accessibility over 24-48 hours.
