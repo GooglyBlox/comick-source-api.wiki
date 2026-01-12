@@ -10,7 +10,7 @@ All pages are Cloudflare-protected. This project does not implement Cloudflare b
 **RESET SCANS** (`reset-scans.org`)  
 All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
 
-**Genz Toon** (`genzupdates.com`)
+**Genz Toon** (`genzupdates.com`)  
 All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
 
 ---
