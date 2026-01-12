@@ -22,6 +22,9 @@ All pages are Cloudflare-protected. This project does not implement Cloudflare b
 **Valir Scans** (`valirscans.com`)  
 All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
 
+**EZ Manga** (`ezmanga.org`)  
+All API endpoints are Cloudflare-protected. This project does not implement Cloudflare bypass.
+
 ---
 
 ## Exclusion Criteria
