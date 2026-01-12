@@ -19,6 +19,9 @@ All pages are Cloudflare-protected. This project does not implement Cloudflare b
 **Setsu Scans** (`setsuscans.com`)  
 All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
 
+**Valir Scans** (`valirscans.com`)  
+All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
+
 ---
 
 ## Exclusion Criteria
