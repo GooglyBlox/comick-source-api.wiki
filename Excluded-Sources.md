@@ -28,6 +28,9 @@ All API endpoints are Cloudflare-protected. This project does not implement Clou
 **Necro Scans** (`necroscans.com`)   
 All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
 
+**Nyx Scans** (`nyxscans.com`)   
+All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
+
 ---
 
 ## Exclusion Criteria
