@@ -13,7 +13,7 @@ All pages are Cloudflare-protected. This project does not implement Cloudflare b
 **Genz Toon** (`genzupdates.com`)  
 All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
 
-**Drake Scans** (`drakecomic.org`)  
+**Drake Scans** (`drakecomic.org`)   
 All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
 
 **Setsu Scans** (`setsuscans.com`)  
@@ -25,7 +25,7 @@ All pages are Cloudflare-protected. This project does not implement Cloudflare b
 **EZ Manga** (`ezmanga.org`)  
 All API endpoints are Cloudflare-protected. This project does not implement Cloudflare bypass.
 
-**Necro Scans** (`necroscans.com`)
+**Necro Scans** (`necroscans.com`)   
 All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
 
 ---
