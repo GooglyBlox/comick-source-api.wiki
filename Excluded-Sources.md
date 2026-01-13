@@ -25,6 +25,9 @@ All pages are Cloudflare-protected. This project does not implement Cloudflare b
 **EZ Manga** (`ezmanga.org`)  
 All API endpoints are Cloudflare-protected. This project does not implement Cloudflare bypass.
 
+**Necro Scans** (`necroscans.com`)
+All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
+
 ---
 
 ## Exclusion Criteria
