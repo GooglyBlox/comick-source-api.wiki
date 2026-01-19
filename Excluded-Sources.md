@@ -34,6 +34,9 @@ All pages are Cloudflare-protected. This project does not implement Cloudflare b
 **VyManga** (`vymanga.net`)   
 Series pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
 
+**AllManga** (`allmanga.to`)   
+All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
+
 ---
 
 ## Exclusion Criteria
