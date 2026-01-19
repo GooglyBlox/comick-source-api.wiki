@@ -31,6 +31,9 @@ All pages are Cloudflare-protected. This project does not implement Cloudflare b
 **Nyx Scans** (`nyxscans.com`)   
 All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
 
+**VyManga** (`vymanga.net`)   
+Series pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
+
 ---
 
 ## Exclusion Criteria
