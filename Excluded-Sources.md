@@ -37,6 +37,9 @@ Series pages are Cloudflare-protected. This project does not implement Cloudflar
 **AllManga** (`allmanga.to`)   
 All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
 
+**Kaynscan** (`kaynscan.com`)   
+All pages are Cloudflare-protected. This project does not implement Cloudflare bypass.
+
 ---
 
 ## Exclusion Criteria
